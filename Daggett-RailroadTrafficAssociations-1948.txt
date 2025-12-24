@@ -1,0 +1,632 @@
+American Economic Association
+
+Railroad Traffic Associations and Antitrust Legislation
+Author(s): Stuart Daggett
+Source: The American Economic Review, Vol. 38, No. 2, Papers and Proceedings of the
+Sixtieth Annual Meeting of the American Economic Association (May, 1948), pp. 452-464
+Published by: American Economic Association
+Stable URL: https://www.jstor.org/stable/1910513
+Accessed: 29-11-2025 07:28 UTC
+JSTOR is a not-for-profit service that helps scholars, researchers, and students discover, use, and build upon a wide
+range of content in a trusted digital archive. We use information technology and tools to increase productivity and
+facilitate new forms of scholarship. For more information about JSTOR, please contact support@jstor.org.
+Your use of the JSTOR archive indicates your acceptance of the Terms & Conditions of Use, available at
+https://about.jstor.org/terms
+
+American Economic Association is collaborating with JSTOR to digitize, preserve and extend
+access to The American Economic Review
+
+This content downloaded from 67.115.155.19 on Sat, 29 Nov 2025 07:28:01 UTC
+All use subject to https://about.jstor.org/terms
+
+TRANSPORTATION AND PUBLIC UTILITIES
+RAILROAD TRAFFIC ASSOCIATIONS AND ANTITRUST
+LEGISLATION
+
+By STUART DAGGETT
+University of California
+
+The contentious matter with which I shall have to deal in this paper
+includes some questions of fact and some questions of law and policy.
+The principal question of fact is that raised in describing the operations of traffic associations. The difficulty is not, however, as serious as
+it might be, because we have, in this case, an unusual amount of official
+material developed over a considerable period of time. There are differ-
+
+ences in characterization and interpretation, but a good deal of agreement upon what has actually taken place.
+Railroad traffic associations and rate bureaus consider proposals for
+changes in rates, rules, and regulations and traffic practices submitted
+to them by railroads or shippers. Proposals are docketed and the
+dockets are made public. There is appeal from decisions reached. Subjects dealt with range from trivial cases to issues of considerable
+scope and importance. Problems of the latter sort have included the
+publication of rates over circuitous routes, the technique to be followed
+in reducing railroad rates to meet truck competition, and the establishment of joint rates between rail and motor carriers. Carriers also
+confer through their associations when they have to deal with orders of
+the Interstate Commerce Commission, such as those combining classifications or requiring large-scale adjustments of territorial rates, or
+
+when they stuidy similar questions upon their own initiative.
+Railroads insist that individual carriers are not bound by the decisions of traffic associations at any level, including in this statement
+resolutions or declarations of the Association of American Railroads.
+This assertion is supported by the wording of the various traffic agree-
+
+ments, in which the right of each company to take independent action
+is preserved. There seems to be no sufficient ground for questioning the
+
+legal right of members of traffic associations to exercise their own final
+
+judgment on matters of practice or policy which come before them,
+subject to the necessity of following a prescribed procedure which may
+involve delay. From the legal point of view, however, it is to be recalled
+that very similar reservations in the Trans-Missouri Freight Association agreement and in the Joint Traffic Association agreement some
+fifty years ago were held insufficient to protect the railroads from the
+impact of the Sherman law. The court then held that a company whose
+board of directors resolved to change rates against the wish of the
+
+This content downloaded from 67.115.155.19 on Sat, 29 Nov 2025 07:28:01 UTC
+All use subject to https://about.jstor.org/terms
+
+TRANSPORTATION AND PUBLIC UTILITIES 453
+
+pertinent association would risk a relentless w
+it on the part of the whole association. Times have changed, and there
+is no evidence, except perhaps in two cases presented by the Depart-
+
+ment of Justice, of any retaliatory action by members of a traffic association as a group in recent years against carriers with independent
+views. Nor is there any insuperable difficulty in withdrawing from the
+Association of American Railroads, as the action of the Chesapeake
+and Ohio has shown. Doubtless a railroad will not lightly cut rates
+in the face of resolute opposition by other carriers in an area, but this
+restraining influence would be present to some extent, even if no traffic
+agreement were in force. It would seem probable, also, that the influence of modern traffic organizations upon railroad rate making has
+been and now is due more to vigorous leadership, exercised for purposes of which carriers in general have approved, than upon fear of
+retaliation or the binding quality of codes. Yet this does not mean that
+this influence has been negligible. A realistic appraisal of the rate bureau
+
+institution will start with a contrary assumption, and will proceed from
+such a beginning to an analysis of problems of policy and of court
+review.
+The statutes which may, and which the Department of Justice in-
+
+sists do, forbid practices common in traffic association experience are
+the antitrust laws. For the most part, this means the Sherman Act of
+1890 and the Clayton Act of 1914, as amended. For some purposes
+the phrase "antitrust laws" may also include other statutes which incorporate the Sherman and Clayton Acts by reference, or which independently denounce combinations in restraint of trade.
+Early decisions interpreting the Sherman Act are familiar to econo-
+
+mists, and there is not time, here, to review in any detail even the
+course of recent litigation. Reference must be made specifically, however, to the case of U.S. vs. Socony-Vacuum Oil Company, 1940, because this case provoked the last major decision expounding the meaning of the Sherman law. The Socony case involved an agreement by
+producers to control "distress" selling in the oil industry. Disorganized
+conditions in the industry, resulting from overproduction, had reached
+an acute state in the oil business. The commodity specially named was
+gasoline. In 1933, it appeared that certain independent refiners would
+have a large volume of distress gasoline which they would be obliged
+to sell. The parties did not, as they had in an earlier instance, organize
+
+a single selling agency to meet the threat. But instead, the large oil
+companies arranged each to purchase, at fair market prices, the surplus
+which independent refiners were about to sell.
+
+The Supreme Court refused, in the Socony-Vacumm case, to follow
+a suggestion in one of its earlier decisions, that an agreement for stabil-
+
+This content downloaded from 67.115.155.19 on Sat, 29 Nov 2025 07:28:01 UTC
+All use subject to https://about.jstor.org/terms
+
+454 AMERICAN ECONOMIC ASSOCIATION
+
+izing purposes might be approved. On the contrary, and replying to the
+arguments of the defendant corporations, it held: (1) that a combination formed for the purpose and with the effect of raising or stabilizing
+prices was illegal per se; (2) that there might be effective control over
+
+a market, even though the power possessed fell far short of domination; (3) that the fact that buying programs may have been consistent
+with the general objectives and ends sought to be obtained under the
+
+National Industrial Recovery Act did not relieve the parties from the
+prohibitions of the Sherman law.
+It follows from the last ruling of the Supreme Court that an agreement with reference to price is illegal under the Sherman Act. It is
+not important whether prices are raised or lowered or merely stabilized.
+The agreement is illegal even if it is not carried out. An arrangement
+
+which is designed to or which has an effect upon price is prohibited, in
+spite of the fact that it may produce results which statutes, other than
+the Sherman law, approve. While the Socony and other recent cases
+do not deal with carriers, and while it would be presumptuous to predict the opinion of the Supreme Court in pending litigation, the tendency of the Court to strict construction of antimonopoly legislation is
+very clear.
+The legal argument against the continuance of present railroad traffic associations is uncomfortably strong from the point of view of those
+who believe in the usefulness of associations unless, at least, their current functions are considerably curtailed. If it should be believed that
+associations supply machinery, and perhaps the only practical machinery, for encouraging desirable co-operation between independent
+railroads, Congress should consider some alteration in the law. This
+brings us to a discussion of specialized legislation and to the regulative
+and economic aspects of the rate bureau problem.
+The legislative history of traffic agreements goes back to the old pool.
+
+We may omit this part of the story. The next legislative action affecting
+traffic agreements was, of course, the passage of the Antitrust Act of
+1890 and its application to traffic associations by the Trans-Missouri
+Freight and the Joint Traffic Association cases of 1897 and 1898. These
+
+cases, also, are well known. After the Supreme Court decision, complaint was filed alleging that the Official Classification Committee,
+equally with the condemned associations, was in violation of law, but
+the Attorney General refused to sue. In 1910, with the support of
+President Taft and substantial segments of the Republican and Progressive parties, a bill was introduced into Congress which, among
+other things, exempted railroad associations from the Sherman law in
+ways and under conditions which were defined. The clauses exempting
+
+associations provoked a long debate and were ultimately withdrawn in
+
+This content downloaded from 67.115.155.19 on Sat, 29 Nov 2025 07:28:01 UTC
+All use subject to https://about.jstor.org/terms
+
+TRANSPORTATION AND PUBLIC UTILITIES 455
+
+order, presumably, not to risk defeat of the le
+1914, the bill which ultimately became the Clay
+tained provisions exempting associations of tra
+ing, and other officers from the Sherman Act,
+stricken out.
+
+The first time that traffic associations have been seriously attacked
+by the federal Department of Justice in recent years was in 1941, when
+the Trenton Potteries and the Socony-Vacuum Oil Company decisions
+suggested that modern arrangements might be more vulnerable than
+had been supposed. There were two occasions on which the government took action.
+
+One development was during World War II. In March, 1942, the
+Attorney General, the Secretary of War, and the Secretary of the
+Navy recommended to the President that federal court investigations,
+prosecutions, and suits under the antitrust laws should be examined
+by the three departments and that the Attorney General should defer
+action in any particular matter when the three agreed that legal proceedings would interfere with all-out prosecution of the war. In cases
+of doubt, the President was to decide. This recommendation was approved by the President. It gave no immunity against ultimate indictment, but only freedom from the task of immediate defense.
+Mere relief from the threat of immediate prosecution did not, however, meet the necessities of the case. Accordingly, in June, 1942, Congress inserted a section in the Small Business Act to the effect that
+the Chairman of the War Production Board might certify to the Attorney General that the doing of aniy act or thing or the omission to
+do any act or thing was requisite to the prosecution of the war. The
+Act further provided that the doing or omission of an act or thing so
+certified should be deemed in the public interest and that no prosecution or civil action should be commenced with reference thereto under
+the antitrust laws of the United States or the Federal Trade Commission Act. This went far beyond the agreement reached in March.
+It does not appear that Section 12 of the Small Business Act was
+passed with railroad associations particularly in mind. Nor was it regarded by the Department of Justice as sufficient to protect these associations in rate cases. On the contrary, the Attorney General prepared to submit indictments against rate bureaus to a grand jury in
+Chicago, after the new statute had been passed, which attacked the
+entire method of rate conference as then organized.
+According to Mr. Arnold, of the Department of Justice, competition
+was important in wartime. Competition in transportation was not only
+needed for national security in the future, but it was needed immediately to promote the nation's all-out war effort. And more specifically,
+
+This content downloaded from 67.115.155.19 on Sat, 29 Nov 2025 07:28:01 UTC
+All use subject to https://about.jstor.org/terms
+
+456 AMERICAN ECONOMIC ASSOCIATION
+
+and with reference to opposition by the Interstate Commerce Commission, Mr. Arnold wrote:
+The fundamental differences between this Division and the Commission is whether the
+Government shall preserve that measure of competition and independent action in the
+establishment of transportation rates which is not detrimental to the war effort, or whether
+the war emergency shall be the occasion for abolishing by administrative fiat all vestiges
+of independent competitive action in such rate making.
+
+On the other hand Mr. Eastman, Director of Defense Transportation, said to a committee of Congress:
+I ask you whether you think that at a time when traffic is at a superpeak and the
+individual carriers, for the most part, have no difficulty in obtaining all the traffic they
+can handle, and more, there could be any competitive incentive for reducing rates, regardless of the rate bureaus?
+
+As a matter of fact, the only incentives for reducing rates under such conditions are,
+first, a patriotic desire to help the Government in the prosecution of the war and, second,
+Government control. If there is any need for remedy in this time of war, which I do not
+concede, plainly the remedy is not to depend upon competition but to make Government
+
+control more effective.
+
+Secretary of War Stimson and Under Secretary of the Navy Forrestal agreed with Mr. Eastman rather than with Mr. Arnold in his
+
+attitude toward rate bureaus. The result of their protests was, first,
+that the Chicago grand jury adjourned without action upon railroad
+
+indictments and, second, that Mr. Nelson, Chairman of the War Production Board, issued a certificate under Section 12 of the Small
+Business Act. By this certificate, No. 44, Mr. Nelson specifically approved "joint action by common carriers or freight forwarders . . .
+
+through rate bureaus, rate conferences, or other similar carrier or
+forwarder organizations, in the initiation and establishment of rates,
+fares, and practices pertaining thereto," provided that such action
+should be taken in compliance with regulations formulated by the
+Interstate Commerce Commission. The certificate remained in force
+
+until October 1, 1946. The episode which culminated in the issue of the
+certificate was the first attempt of the Department of Justice to apply
+later Supreme Court decisions to traffic associations in the railroad
+field.
+In June, 1944, the state of Georgia filed suit against some twenty
+railroad companies, alleging that these companies had employed rate
+bureaus, conferences, and other rate-fixing agencies to set rates which
+discriminated against shippers in the state of Georgia. Evidence submitted and briefs of counsel dealt at length with the operation and responsibilities of traffic associations. The Supreme Court held that the
+state was entitled to show, if it could, the violations of law charged
+in the complaint.' These proceedings are still pending.
+
+The second initiative of the Department of Justice was not, however,
+the Georgia case, but the suit which the department brought, in
+1324 U.S. 439, 1945.
+
+This content downloaded from 67.115.155.19 on Sat, 29 Nov 2025 07:28:01 UTC
+All use subject to https://about.jstor.org/terms
+
+TRANSPORTATION AND PUBLIC UTILITIES 457
+
+August, 1944, at Lincoln, Nebraska, agains
+can Railroads, the Western Association of Railroads, the Western
+Association of Railway Executives, certain bankers, and a long list of
+so-called "coconspirators" which included railroads in the southern
+and eastern states. The complaint charged defendants generally with
+
+combining in restraint of trade and with attempting to monopolize. It
+specified acts allegedly taken in pursuance of these unlawful purposes
+and asked for injunctions and orders of dissolution. The defense countered with a motion to dismiss, based on the contention that the organizations and actions mentioned were protected by Certificate No.
+44 issued under Section 12 of the Small Business Act. It also addressed
+itself to the merits of the case. Briefs in this controversy, also, were
+filed, and evidence was taken. The motion to dismiss was denied. This
+
+suit is still before the District Court at Lincoln. It will ultimately reach
+the Supreme Court of the United States.
+This brings us to a renewed attempt to protect traffic associations by
+
+legislative exemption. The first new proposal was embodied in S.942,
+submitted to the 78th Congress, on April 2, 1943, by Senator Wheeler.
+This bill died in committee. Mr. Bulwinkle, of North Carolina, introduced legislation in the House in May but this, too, failed to pass.
+The task of legislation was resumed in 1945. Mr. Bulwinkle now
+
+introduced a bill which passed the House by a vote of 277 to 45. All but
+one of the Democratic votes cast were for the bill, and 161 out of
+203 Republican votes. The proposed law was reported to the Senate
+and was there debated, but Congress adjourned before the Senate had
+acted. In January, 1947, Mr. Bulwinkle again laid a project before
+the House and Senator Reed followed with substantially the same bill
+in June. The Senate debated and approved the Reed plan by a vote of
+60 to 27. Forty-three Republicans and 17 Democrats voted aye, and 3
+Republicans and 24 Democrats no. Congress recessed before the House
+
+had discussed the legislation. Advocates of the bill hope that it will be
+pasSed when Congress reconvenes.
+
+Summarizing the Reed-Bulwinkle bill in its latest form, we find that
+it authorizes the following action and grants the following powers:
+1. Any common carrier subject to the Interstate Commerce Act and
+
+any freight forwarder may apply to the Interstate Commerce Commission for approval of an agreement with other carriers concerning
+rates, fares, charges, classifications, divisions, allowances, time sched-
+
+ules, routes, the interchange of facilities, the settlement of claims, the
+promotion of safety, or the promotion of adequacy, economy, or efficiency of operation or service, under such rules as the commission may
+prescribe.
+
+2. The commission may approve the agreement and then later
+
+This content downloaded from 67.115.155.19 on Sat, 29 Nov 2025 07:28:01 UTC
+All use subject to https://about.jstor.org/terms
+
+458 AMERICAN ECONOMIC ASSOCIATION
+
+modify or terminate its approval, specifying terms and conditions in
+either case, subject to certain qualifications and conditions:
+a) The commission can approve agreements between carriers of
+different types, such as railroad and motor carriers, only when the
+agreement is limited to freight classification or to joint rates and
+through routes.
+
+b) The commission cannot approve an agreement for pooling, division, consolidation, merger, purchase, lease, acquisition, or other
+transaction to which Section 5 of the Interstate Commerce Act is
+applicable.
+
+c) The commission cannot approve an agreement unless each party
+thereto retains the right of independent action and unless the agreement, within a described territory, is open to all carriers of a given
+class.
+
+3. Each approved conference, bureau, committee, or other organization established or continued pursuant to any agreement approved by
+
+the commission shall maintain records open to the commission and
+shall make reports to the commission.
+
+4. Any person, including the Attorney General, may make complaint to the commission, alleging that carrier actions are contrary to
+the terms of an approved agreement.
+
+5. No agreement approved by the commission and no conference or
+joint or concerted action pursuant thereto shall be deemed to be a
+contract, combination, conspiracy, or monopoly in restraint of trade or
+commerce within the meaning of the antitrust laws.
+
+6. The commission's approval of an agreement shall not be construed as approval of action taken under an agreement. Rates, classifications, etc., that is to say, still must be submitted to the commission according to procedures established elsewhere in the Interstate
+Commerce Act.
+7. The enactment of the section shall not deprive the Supreme
+Court of jurisdiction in the Georgia case.
+The Reed-Bulwinkle bill and its predecessors, and the Georgia and
+Lincoln litigation and the cases which went before them, present two
+
+distinct points of view.
+In general, opponents of pending legislation, and the Department of
+Justice in particular, assert that free competition between railroad
+companies is essential to protect the public interest. They believe that
+
+this free competition leads to lower rates and to more efficient service.
+In special cases, as in the South, they maintain that it will prevent improper sectional prejudice. These contestants declare that traffic as-
+
+sociations restrain competition. They insist that Interstate Commerce
+Commission regulations are not and cannot be made sufficiently power-
+
+This content downloaded from 67.115.155.19 on Sat, 29 Nov 2025 07:28:01 UTC
+All use subject to https://about.jstor.org/terms
+
+TRANSPORTATION AND PUBLIC UTILITIES 459
+
+ful, pervasive, or discriminatory to protect the public when competition is removed.
+Supporters of current bills reply that traffic associations do not
+
+restrain competition. They think that a sanctioned plan for carrier
+conference has technical advantages in rate quotation and is highly
+useful in adjusting one rate to another. They conclude that Interstate
+Commerce Commission regulation is entirely adequate for purposes of
+control.
+
+The discussion of these differences is not carried on in a friendly
+atmosphere of academic debate.
+There are difficulties in dealing with a highly contentious matter
+
+of the sort outlined in the preceding paragraphs when the points
+at issue are under consideration both by Congress and by the courts.
+It seems necessary, however, to say something about these problems
+from an outside point of view.
+Technically, rate bureaus or traffic associations are efficient devices
+for the consideration, determination, and publication of rate changes
+in which more than one railroad is interested. This is because they
+provide place, time, and established procedure for discussion. The
+advantages of these facilities to the carriers are obvious enough; but
+shippers also benefit, first, because notice of all changes is published
+before action is taken, second, because anyone who desires is given
+opportunity to be heard, and third, because any shipper may have a
+proposal of his own docketed and may appeal from a lower to a higher
+committee if the first decision is adverse. It is true that railroad con-
+
+ferences are not impartial judicial agencies, but neither would individual carriers be impartial if separately approached.
+The Department of Justice criticizes the slowness of association
+procedure. There may, undoubtedly, be delay, and this delay may work
+
+to the disadvantage of the shipper when requests are made for rate
+reduction. Its extent depends upon the particular case. Noncontentious
+proposals seem to be promptly handled. Evidence from the Pennsylvania Railroad Company, covering the months of April, May, and
+June, 1942, shows that 47 per cent of the proposals which that carrier
+submitted to conference were disposed of within fifteen days. Perhaps
+proposals of shippers were not so quickly examined. And contentious
+matters may drag along. Obviously the publication of notice of a sug-
+
+gested change, the period afforded shippers to request a hearing, the
+consideration of a plan by a rate committee of an association, the
+processes of appeal and, when it occurs, the declaration of intention
+to take independent action, take time. In some cases, notably those
+dealing with transcontinental rates, a final adverse decision upon a
+proposed rate may be delayed a year or more. Undoubtedly the pro-
+
+This content downloaded from 67.115.155.19 on Sat, 29 Nov 2025 07:28:01 UTC
+All use subject to https://about.jstor.org/terms
+
+460 AMERICAN ECONOMIC ASSOCIATION
+
+cedure of traffic associations is cumbrous. On
+be assumed that a shipper who attempted to secure a rate change that
+required the co-operation of or affected the interests of several railroads would obtain quick disposition. Nor should it be forgotten that
+proposals to make alterations in a tariff structure deserve careful
+preliminary consideration. Rate stability has its merits as well as
+rapidity of change.
+
+The balance of advantage from the point of view of procedure is on
+the side of joint rather than of individual examination of suggestions
+
+for modification of existing railroad charges. The effect of joint consideration upon rates is more difficult to appraise.
+The Department of Justice and opponents of the Reed-Bulwinkle
+
+bills in Congress argue that the antitrust laws should not be amended
+in the interest of effective utilization of rate bureaus, because such
+bureaus or conferences eliminate competition. This is an overstatement which should be obvious to anyone familiar with the efforts of
+rail traffic officers to attract business from each other or to any observer who is acquainted with the structure of railroad tariffs. There
+is some reason to expect, however, that traffic associations may modify
+the intensity of interrailroad rate rivalries. Individual railroads are
+not bound by decisions of traffic associations; they do accept most
+of them. This alone is not proof of restraint; partly because requests
+for rate changes initiated by shippers and denied by associations frequently contemplate reductions which railroads would individually
+refuse, and partly because independent rate cutting, with or without
+an association, is expensive when it starts a fight. It is evident, however, that early knowledge of what its competitors will do is an advantage to any company in setting price, and that a chance for
+friendly argument is not to be despised. This is oligopoly and, in the
+extreme case, it has a flavor of monopoly control. Carriers emphasize
+the lack of authority of rate bureaus. The public has always believed,
+
+however, that while traffic associations need not keep rates high, the
+policy and tendency of rate bureaus is to raise railroad rates or to
+slacken the speed of their decline. It is very likely that, in this opinion,
+the public has been right.
+
+An outside observer would be inclined to believe that rail traffic
+associations do, somewhat, limit interrailroad competition, although
+this competition is by no means entirely destroyed. This is not, however, the entire story.
+
+It is a useful function of a traffic association, for one thing, to generalize rate changes when they occur so as to minimize distortions and
+diversions of traffic. Mr. Eastman has properly remarked that when
+there is more than one route between two points, the rates must ordi-
+
+This content downloaded from 67.115.155.19 on Sat, 29 Nov 2025 07:28:01 UTC
+All use subject to https://about.jstor.org/terms
+
+TRANSPORTATION AND PUBLIC UTILITIES 461
+
+narily be the same by all routes. In the case of rates from widely
+
+separated origins to a common market, a change in one rate may impel
+a change in all. An alteration in the rate basis on one commodity between certain points may even force changes in the rates on other
+commodities between different points. Related action in many cases
+actually promotes competition in the sense that it makes it possible for
+shippers to utilize several lines instead of only one.
+It is also possible to maintain that some limitation of competition
+is appropriate in a regulated industry, provided that the limitation
+makes for economy and that the over-all earnings of the industry are
+not unreasonably high. Both of these conditions are probably fulfilled
+in railroading. With respect to earnings it is common knowledge that
+rail carriers are subject to compelling pressure from water and motor
+transport and that the profits which railroads make, as well as the
+details of their pricing system, are under strict regulatory control. It
+would be difficult to show that railroad earnings during recent years
+have been, as a whole, exorbitant, unless, indeed, one were prepared to
+write off a major portion of rail investment because of technological
+changes since the end of the first World War. With respect to economy,
+we have abundant government authority for the proposition that some
+restriction in railroad competition is justifiable in the public interest
+in order to avoid waste and to prevent the carriage of some commodi-
+
+ties or classes of commodities at prices which do not cover cost. The
+Department of Justice seems committed to a theory of atomistic competition which does not recognize these or many other similar questions
+which arise. Its view differs from that held by the Interstate Commerce Commission to a degree which has led the head of the Office of
+Defense Transportation to characterize the department's activity as a
+direct attack upon the principles of regulation.
+This brings us to the matter of the efficiency of regulation. It is
+essential to the position of the Department of Justice that the Interstate Commerce Commission cannot secure, in the public interest, a
+satisfactory level or a proper adjustment of railroad rates. And it is
+necessary for those who hold a contrary opinion to believe that railroad
+regulation is at least reasonably efficient, if co-ordinated and associated
+rail pricing is to be allowed.
+The Department of Justice gives three general reasons to justify an
+adverse conclusion in these matters.
+
+One of these reasons is that, by necessity, the Interstate Commerce
+Commission can review only a negligible proportion of the rates which
+are filed with it in any year. This point was given publicity by testimony of Mr. Barnes, consulting economist to the Department of
+Justice. Mr. Barnes said that 99 per cent of the rate changes filed with
+
+This content downloaded from 67.115.155.19 on Sat, 29 Nov 2025 07:28:01 UTC
+All use subject to https://about.jstor.org/terms
+
+462 AMERICAN ECONOMIC ASSOCIATION
+
+the -commission became effective without investigation by government
+authority. The inference was obvious. In specific criticism of this estimate Mr. Aitchison, Chairman of the Interstate Commerce Commission, replied that in the period covered by the Barnes statement, 14
+per cent of the new rates filed came to the commission in response to
+its order in a single case, and that 40 per cent, instead of 1 per cent,
+either received the direct approval of the commission, or were filed in
+response to the commission's mandate, or received administrative consideration in the commission after investigation. It may be added that
+
+a large proportion of new tariffs are of a purely routine character, involving such matters as the extension of expiration dates and the
+republication of tariffs when supplements have become too numerous. Any reasonable familiarity with commission decisions will supply
+evidence of the far-reaching effect of the commission's rulings upon
+rates which are fixed in conformity with rates which are imposed, and
+
+so do not need separate examination. These facts, and Mr. Aitchison's
+testimony, should dispose of the particular argument to which this
+paragraph refers.
+Another reason, mentioned in the Georgia case, is that there is a
+zone of reasonableness in rate determination, and that the commission
+can only fix the limits of this zone. Hence the conclusion that the commission will not and cannot fix rates at as low a level as that which
+competition would compel. Since the Supreme Court has made this
+statement, it is the law. It should be observed, however, that the concept of "zone reasonableness," as described, has no support in logic or
+in economics, but only in the uncertainties of the judicial mind, and
+that rates approved by the commission may always be required to be
+the precise rates which the railroads charge. Yet it is true that private
+interest supplies an incentive to price reduction when the earnings
+from successful competitive enterprise are allowed to remain in private
+hands. A scheme of regulation must take this fact into account and
+balance it against other characteristics of the regulatory plan.
+Finally, the Interstate Commerce Commission is criticized either
+because specified decisions are said to have been bad or because its
+activities, especially if the Reed-Bulwinkle bill is approved, would tres-
+
+pass upon fields which should be occupied by the courts. Questions of
+prestige are introduced. This last tendency is marked since the preliminary decision in the Georgia case.
+On the whole there is little evidence that the Department of Justice
+has impressed public opinion by its criticisms. On the contrary, public
+reaction rather supports than opposes the Reed-Bulwinkle bill and, by
+inference, the technique of present railroad regulatory control. Doubt-
+
+less most people know little and care less about the problem. Yet a list
+
+This content downloaded from 67.115.155.19 on Sat, 29 Nov 2025 07:28:01 UTC
+All use subject to https://about.jstor.org/terms
+
+TRANSPORTATION AND PUBLIC UTLITIES 463
+
+has been submitted to Congress which includes nearly a thousarld
+names of organizations of one kind or another represented in Washington during the 79th and 80th Congresses or in whose behalf there
+has been testimony favoring an amendment to the law. Among these
+are the National Industrial Traffic League, which is the most important
+
+shipper's group, the National Grange, and other farm organizations,
+the Intercoastal Steamship Freight Association, and a large number of
+state and city chambers of commerce. Still more significant are the
+
+thirty-one public utility commissions, along with the National Association of Railroad and Public Utility Commissions, the Office of Defense
+Transportation, the Interstate Commerce Commission, and some state
+legislatures, not including that of the state of Georgia, which have endorsed recent bills. While some persons will sign anything, and while
+the parties mentioned are not committed to particular clauses of proposals which have been altered at different times, this aggregation
+cannot easily be brushed aside.
+The fact is that the regulatory machinery which controls public
+business in the United States is up in arms. It would appear, also, that
+shippers definitely wish to have present provisions for intercarrier
+consultation continued, on the assumption that methods will be improved. Shippers do not object on principle to carrier efforts to raise
+some rates and to eliminate some services which entail unusual costs;
+they are willing to operate under and to make a case before the Interstate Commerce Commission when railroads, in their opinion, fail to
+satisfy their needs.
+
+We must not exaggerate. Rail traffic associations of a sort will
+doubtless continue, even if the Reed-Bulwinkle bills do not pass and
+the Supreme Court adheres to a strict construction of the antitrust
+laws. If we were to list the activities which would be permissible with
+strict construction and without special legislation, we should probably
+find that they would include at least rate publication, simplification of
+
+tariffs, technical consideration of rate handling routine, and, possibly,
+discussions between carriers looking toward the establishment of
+through rates. They would, doubtless, also include conferences de-
+
+signed to remodel rate structures in conformity with commission
+orders. Possibly the courts would permit more than this-we cannot
+say. There are things, however, which carriers probably would not be
+
+able to continue doing through associations unless the Reed-Bulwinkle
+bill were passed. If we are to believe counsel who have been active in
+litigation on the government side, they would not be allowed to confer
+
+on changes in rates which applied on the lines only of a single carrier.
+It is argued that each railroad should exercise its own managerial discretion in such matters, even though a change of rates upon a single
+
+This content downloaded from 67.115.155.19 on Sat, 29 Nov 2025 07:28:01 UTC
+All use subject to https://about.jstor.org/terms
+
+464 AMERICAN ECONOMIC ASSOCIATION
+
+line might disturb existing relationships and ultimately affect rail
+charges over a broad area of transport. Similarly, while two carriers
+might discuss with each other the establishment of a joint rate in
+which these two would participate, it is said that the discussion would
+or should be limited to the railroads actually participating in the traffic
+movements to which the joint rate would be proposed to apply. This
+again would eliminate prior consideration by carriers who would be
+interested. It is hard to see why companies which operate a direct
+route between stations A and B should have more concern in a proposed through rate than would companies operating a convergent route
+from C to B; the distinction is, however, strongly made. In general,
+it seems clear that carriers would not be allowed to initiate changes in
+rate relationships, through conference, that raised questions of discrimination not determined by the Interstate Commerce Commission.
+Nor could they safely survey the rates and practices of American
+railroads with a view to correcting charges which were unusually or
+unreasonably low on a comparative basis and from the point of view
+of railroads as a whole, or practices which were unreasonably expensive. Such remedial action could be taken only by individual carriers
+or through investigation and order of the regulatory authority. And,
+of course, associations would not be permitted to assist railroads in
+formulating common policies which would be followed in dealing with
+carriers of other types. An illustration of this is the circumstance that
+conference between rail and water carriers in connection with the fixing
+of transcontinental rates has already required special clearance by the
+Attorney General. They would not be able, that is to say, to organize
+the railroads as an industry, in traffic matters, with respect to internal
+structure and outside relations.
+
+There is much that is arguable in the foregoing. Yet it is not unreasonable, it seems to the writer, to believe that railroad associations
+do, on the whole, encourage constructive consideration of the larger
+problems of the railroad industry and that regulatory control is sufficient, in these days, to protect the public from abuse. And the writer
+has earlier remarked that associations are extremely useful from the
+technical point of view. If these simple conclusions are correct, rate
+bureaus should be continued. Railroads would not stop running if the
+functions of traffic associations were greatly reduced, but their efficiency might be impaired.
+
+This content downloaded from 67.115.155.19 on Sat, 29 Nov 2025 07:28:01 UTC
+All use subject to https://about.jstor.org/terms
+
+
